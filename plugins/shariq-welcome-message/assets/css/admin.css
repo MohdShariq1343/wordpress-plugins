@@ -1,0 +1,16 @@
+.swm-admin-wrap {
+    max-width: 850px;
+}
+
+.swm-admin-wrap h1 {
+    margin-bottom: 12px;
+}
+
+.swm-admin-wrap .form-table th {
+    width: 190px;
+}
+
+#swm-character-count {
+    margin-left: 8px;
+    font-weight: 600;
+}

@@ -1,0 +1,42 @@
+.swm-message {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.swm-message__text {
+    margin: 0;
+    color: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+}
+.swm-welcome__dismiss {
+    flex: 0 0 auto;
+    padding: 5px 14px;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    font: inherit;
+    font-size: 14px;
+}
+
+.swm-welcome__dismiss:hover,
+.swm-welcome__dismiss:focus {
+    background: #ffffff;
+    color: #111827;
+}
+
+@media (max-width: 600px) {
+    .swm-message {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
